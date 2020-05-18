@@ -1,5 +1,3 @@
-# Manuel d'utilisation
-
 ## Page d'accueil
 
 Pour commencer à utiliser DOMMA, vous devez contacter l'administrateur du site afin d'être inscrit. L'application est intégralement sécurisée, la page de login étant la seule partie accessible aux utilisateurs non identifiés.
@@ -7,6 +5,8 @@ Pour commencer à utiliser DOMMA, vous devez contacter l'administrateur du site 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/48241779/82092103-e8cc9980-96f8-11ea-94ba-5035ea62c35c.jpg" alt="DOMMA" width="60%">
 </p>
+
+-----------------------------
 
 ## Administrateur
 
