@@ -5,5 +5,3 @@ Le fonctionnement des macros se base sur le langage de requêtes SQL. La connais
 
 Si vous cherchez plus d'information sur l'installation du projet => [README](https://github.com/cristianemenna/DOMMA/blob/master/README.md)
 
-Si vous cherchez le manuel d'utilisation de l'application =>
-
