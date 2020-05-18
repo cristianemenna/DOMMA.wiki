@@ -22,4 +22,4 @@ Chaque macro est composée d'un titre, d'une description, d'un code et d'un type
 ### Code
 Le code d'une macro correspond à une requête SQL qui sera exécutée sur la table de la base de données contenant les informations d'un fichier. Le code devra obéir à un modèle précis, selon le type de la macro.
 
-Pour voir les modèles de traitement disponibles, consultez la section Modèles de traitement.
+Pour voir les modèles de traitement disponibles, consultez la section [Modèles de traitement](https://github.com/cristianemenna/DOMMA/wiki/Mod%C3%A8les-de-traitement).
